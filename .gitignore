@@ -1,0 +1,12 @@
+# Логи и временные файлы
+*.log
+*.tmp
+Thumbs.db
+desktop.ini
+
+# Артефакты сборки .NET / Visual Studio (если появятся исходники)
+bin/
+obj/
+.vs/
+*.user
+*.suo
